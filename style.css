@@ -1,0 +1,23 @@
+/* style.css */
+
+/* Hide scrollbar for a cleaner, app-like experience */
+body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+body::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+/* Base transitions for character colors */
+.color-transition {
+  transition: color 0.4s ease, text-shadow 0.4s ease, transform 0.4s ease;
+}
+
+/* Glow effect utilities */
+.glow-text {
+  color: #f43f5e; /* tailwind rose-500 */
+  text-shadow: 0 0 25px rgba(244, 63, 94, 0.8);
+  transform: scale(1.05); /* Slight pop when illuminated */
+}
